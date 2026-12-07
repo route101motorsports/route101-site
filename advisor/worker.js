@@ -654,7 +654,7 @@ export default {
       { type: 'text', text: todayLine() }
     ] : [
       { type: 'text', text: RULES + '\n\nKNOWLEDGE:\n' + kb, cache_control: { type: 'ephemeral' } },
-      { type: 'text', text: LANES[lane] }
+      { type: 'text', text: LANES[lane] + '\n' + todayLine() }
     ];
     const useTools = rent ? !!env.BOOQABLE_TOKEN : (lane === 'tires' && !!env.WPS_API_TOKEN);
     const TL = rent ? RENT_TOOLS : TOOLS;
