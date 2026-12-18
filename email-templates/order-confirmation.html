@@ -1,0 +1,129 @@
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#ececec" style="border:0;border-collapse:collapse;background:#ececec;">
+<tr><td align="center" style="border:0;padding:24px 12px;text-align:center;">
+<table role="presentation" width="600" cellpadding="0" cellspacing="0" border="0" bgcolor="#ffffff" style="border:0;border-collapse:separate;width:100%;max-width:600px;margin:0 auto;background:#ffffff;border-radius:14px;font-family:Arial,Helvetica,sans-serif;color:#1a1a1a;">
+
+<!-- HERO -->
+<tr><td bgcolor="#141414" style="border:0;border-bottom:6px solid #F26B00;background:#141414;padding:28px 32px 26px;text-align:left;border-radius:14px 14px 0 0;" align="left">
+  <img src="https://cdn.jsdelivr.net/gh/route101motorsports/route101-site@fa5076c3d2b6110823b8fa3e862284eadf3ab8c1/img/email/r101-logo-full.png" width="220" height="94" alt="Route 101 Motorsports | Go. Just go.&trade;" style="display:block;width:220px;height:94px;max-width:100%;border:0;outline:none;">
+  <table role="presentation" cellpadding="0" cellspacing="0" border="0" style="border:0;"><tr><td height="20" style="border:0;padding:0;height:20px;line-height:20px;font-size:1px;">&nbsp;</td></tr></table>
+  <p style="margin:0;font-family:Anton,Impact,'Arial Narrow Bold','Arial Narrow',Arial,sans-serif;font-size:46px;line-height:50px;letter-spacing:0.5px;color:#ffffff;text-transform:uppercase;">YOU'RE BOOKED<span style="color:#F26B00;">!</span></p>
+  <p style="margin:10px 0 0;font-size:16px;line-height:24px;color:#cfcfcf;">Hi {{customer.name}}, your bike is reserved. Here's everything for your ride.</p>
+  <table role="presentation" cellpadding="0" cellspacing="0" border="0" style="border:0;border-collapse:separate;margin-top:14px;"><tr>
+    <td bgcolor="#F26B00" height="30" valign="middle" style="border:0;background:#F26B00;border-radius:999px;height:30px;padding:0 14px;font-size:13px;line-height:30px;mso-line-height-rule:exactly;vertical-align:middle;white-space:nowrap;font-weight:bold;letter-spacing:1px;color:#141414;text-transform:uppercase;">ORDER #{{order.number}}</td>
+  </tr></table>
+</td></tr>
+
+<!-- TRIP -->
+<tr><td style="border:0;padding:26px 32px 6px;text-align:left;">
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border:0;border-collapse:separate;"><tr>
+    <td width="48%" valign="top" style="border:1px solid #e6e6e6;border-left:4px solid #F26B00;border-radius:10px;padding:14px 16px;text-align:left;">
+      <p style="margin:0;font-size:11px;line-height:14px;letter-spacing:1.5px;text-transform:uppercase;color:#8a8a8a;font-weight:bold;">PICK UP</p>
+      <p style="margin:6px 0 0;font-size:17px;line-height:23px;font-weight:bold;color:#141414;">{{order.startsAt}}</p>
+    </td>
+    <td width="4%" style="border:0;padding:0;font-size:1px;">&nbsp;</td>
+    <td width="48%" valign="top" style="border:1px solid #e6e6e6;border-left:4px solid #141414;border-radius:10px;padding:14px 16px;text-align:left;">
+      <p style="margin:0;font-size:11px;line-height:14px;letter-spacing:1.5px;text-transform:uppercase;color:#8a8a8a;font-weight:bold;">RETURN</p>
+      <p style="margin:6px 0 0;font-size:17px;line-height:23px;font-weight:bold;color:#141414;">{{order.stopsAt}}</p>
+    </td>
+  </tr></table>
+  <p style="margin:12px 0 0;font-size:14px;line-height:21px;color:#555555;">📍 <a href="https://maps.google.com/?q=6351+Corte+Del+Abeto+%23107,+Carlsbad,+CA+92011" style="color:#555555;text-decoration:underline;">6351 Corte Del Abeto #107, Carlsbad, CA 92011</a></p>
+</td></tr>
+
+<!-- ORDER -->
+<tr><td style="border:0;padding:22px 32px 8px;text-align:left;">
+  <p style="margin:0;font-family:Anton,Impact,'Arial Narrow Bold','Arial Narrow',Arial,sans-serif;font-size:22px;line-height:28px;letter-spacing:0.5px;text-transform:uppercase;color:#141414;">YOUR BOOKING<span style="color:#F26B00;">:</span></p>
+</td></tr>
+<tr><td style="border:0;padding:0 32px;text-align:left;" align="left">
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border:1px solid #e6e6e6;border-collapse:collapse;">
+    <tr>
+      <td bgcolor="#f6f6f6" style="border:0;background:#f6f6f6;padding:10px 16px;font-size:11px;letter-spacing:1.5px;text-transform:uppercase;color:#8a8a8a;font-weight:bold;text-align:left;">ITEM</td>
+      <td bgcolor="#f6f6f6" align="center" style="border:0;background:#f6f6f6;padding:10px 8px;font-size:11px;letter-spacing:1.5px;text-transform:uppercase;color:#8a8a8a;font-weight:bold;text-align:center;">QTY</td>
+      <td bgcolor="#f6f6f6" align="right" style="border:0;background:#f6f6f6;padding:10px 16px;font-size:11px;letter-spacing:1.5px;text-transform:uppercase;color:#8a8a8a;font-weight:bold;text-align:right;">PRICE</td>
+    </tr>
+    {{#order.lines}}
+    <tr>
+      <td style="border:0;border-top:1px solid #eeeeee;padding:12px 16px;font-size:15px;color:#1a1a1a;text-align:left;">{{title}}</td>
+      <td align="center" style="border:0;border-top:1px solid #eeeeee;padding:12px 8px;font-size:15px;color:#555555;text-align:center;">{{quantity}}</td>
+      <td align="right" style="border:0;border-top:1px solid #eeeeee;padding:12px 16px;font-size:15px;color:#1a1a1a;text-align:right;white-space:nowrap;">{{displayPrice}}</td>
+    </tr>
+    {{/order.lines}}
+    {{#order.hasDiscount}}
+    <tr>
+      <td colspan="2" style="border:0;border-top:1px solid #eeeeee;padding:10px 16px;font-size:14px;color:#2e7d32;text-align:left;">Discount ({{order.discountPercentage}}%)</td>
+      <td align="right" style="border:0;border-top:1px solid #eeeeee;padding:10px 16px;font-size:14px;color:#2e7d32;text-align:right;white-space:nowrap;">-{{order.discount}}</td>
+    </tr>
+    {{/order.hasDiscount}}
+    {{#order.hasTotalTax}}
+    <tr>
+      <td colspan="2" style="border:0;border-top:1px solid #eeeeee;padding:12px 16px;font-family:Arial,Helvetica,sans-serif;font-size:15px;color:#1a1a1a;text-align:left;">Taxes</td>
+      <td align="right" style="border:0;border-top:1px solid #eeeeee;padding:12px 16px;font-family:Arial,Helvetica,sans-serif;font-size:15px;color:#1a1a1a;text-align:right;white-space:nowrap;">{{order.totalTax}}</td>
+    </tr>
+    {{/order.hasTotalTax}}
+    <tr>
+      <td colspan="2" bgcolor="#141414" style="border:0;background:#141414;padding:14px 16px;font-size:13px;letter-spacing:1.5px;text-transform:uppercase;color:#ffffff;font-weight:bold;text-align:left;">YOUR TOTAL</td>
+      <td align="right" bgcolor="#141414" style="border:0;background:#141414;padding:14px 16px;font-family:Anton,Impact,'Arial Narrow Bold',Arial,sans-serif;font-size:22px;color:#F26B00;text-align:right;white-space:nowrap;">{{order.grandTotalWithTax}}</td>
+    </tr>
+  </table>
+  {{#order.hasDeposit}}
+  <p style="margin:10px 0 0;font-size:13px;line-height:20px;color:#666666;font-family:Arial,Helvetica,sans-serif;">Refundable Security Deposit: <b style="color:#1a1a1a;">{{order.deposit}}</b> (paid at pick-up)</p>
+  {{/order.hasDeposit}}
+</td></tr>
+
+<!-- COVERAGE -->
+<tr><td style="border:0;padding:28px 32px 10px;text-align:left;">
+  <p style="margin:0;font-family:Anton,Impact,'Arial Narrow Bold','Arial Narrow',Arial,sans-serif;font-size:22px;line-height:28px;letter-spacing:0.5px;text-transform:uppercase;color:#141414;">RENTAL COVERAGE</p>
+  <p style="margin:6px 0 0;font-size:14px;line-height:21px;color:#555555;">We pride ourselves on our pricing transparency. So there are no surprises at check-in, did you add Roadside Assurance &amp; Rental Insurance?</p>
+</td></tr>
+<tr><td style="border:0;padding:0 32px;text-align:left;" align="left">
+  <!-- Roadside Assurance card -->
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border:0;border-collapse:separate;"><tr>
+    <td style="border:1px solid #e6e6e6;border-radius:10px;padding:16px;text-align:left;">
+      <p style="margin:0;font-size:11px;line-height:14px;letter-spacing:1.5px;text-transform:uppercase;color:#F26B00;font-weight:bold;">ROADSIDE ASSURANCE</p>
+      <p style="margin:8px 0 10px;font-size:14px;line-height:21px;color:#333333;">Mechanical issues, flat tires, towing, trip interruption and more.</p>
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border:0;border-collapse:collapse;">
+        <tr><td style="border:0;border-top:1px solid #eeeeee;padding:8px 0;font-size:14px;text-align:left;"><a href="https://www.route101motorsports.com/products/protectionplus-assurance" style="color:#141414;font-weight:bold;text-decoration:none;">ProtectionPlus</a> <span style="color:#888888;font-size:12px;">Premium</span></td><td align="right" style="border:0;border-top:1px solid #eeeeee;padding:8px 0 8px 10px;font-size:14px;font-weight:bold;text-align:right;white-space:nowrap;">$39/day</td></tr>
+        <tr><td style="border:0;border-top:1px solid #eeeeee;padding:8px 0;font-size:14px;text-align:left;"><a href="https://www.route101motorsports.com/products/protectionone-assurance" style="color:#141414;font-weight:bold;text-decoration:none;">ProtectionONE</a> <span style="color:#888888;font-size:12px;">Basic</span></td><td align="right" style="border:0;border-top:1px solid #eeeeee;padding:8px 0 8px 10px;font-size:14px;font-weight:bold;text-align:right;white-space:nowrap;">$29/day</td></tr>
+      </table>
+      <p style="margin:8px 0 0;font-size:12px;line-height:17px;color:#888888;">Roadside Assurance is not renter's insurance.</p>
+    </td>
+  </tr></table>
+  <table role="presentation" cellpadding="0" cellspacing="0" border="0" style="border:0;"><tr><td height="12" style="border:0;padding:0;height:12px;line-height:12px;font-size:1px;">&nbsp;</td></tr></table>
+  <!-- RiderSHIELD card -->
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#141414" style="border:0;border-collapse:separate;background:#141414;border-radius:10px;"><tr>
+    <td bgcolor="#141414" style="border:0;background:#141414;border-radius:10px;padding:16px;text-align:left;">
+      <p style="margin:0;font-size:11px;line-height:14px;letter-spacing:1.5px;text-transform:uppercase;color:#F26B00;font-weight:bold;">RIDERSHIELD INSURANCE</p>
+      <p style="margin:6px 0 0;font-family:Anton,Impact,'Arial Narrow Bold',Arial,sans-serif;font-size:26px;line-height:32px;color:#ffffff;">$19<span style="font-size:15px;color:#cfcfcf;">/day</span> <span style="font-family:Arial,Helvetica,sans-serif;font-size:13px;color:#cfcfcf;">($1,000 deductible)</span></p>
+      <p style="margin:2px 0 8px;font-size:13px;line-height:20px;color:#cfcfcf;">Liability, comprehensive, collision &amp; theft.</p>
+      <p style="margin:4px 0 0;font-size:13px;line-height:24px;mso-line-height-rule:exactly;color:#ffffff;"><b style="color:#ffffff;">$1,000,000</b> <span style="color:#bdbdbd;">combined liability</span><br><b style="color:#ffffff;">$30k/$60k</b> <span style="color:#bdbdbd;">bodily injury</span><br><b style="color:#ffffff;">$15,000</b> <span style="color:#bdbdbd;">property damage</span><br><b style="color:#ffffff;">$30k/$60k</b> <span style="color:#bdbdbd;">uninsured motorist</span><br><b style="color:#ffffff;">$2,000</b> <span style="color:#bdbdbd;">medical payments</span></p>
+      <table role="presentation" cellpadding="0" cellspacing="0" border="0" style="border:0;border-collapse:separate;margin-top:12px;"><tr>
+        <td bgcolor="#F26B00" height="36" valign="middle" align="center" style="border:0;background:#F26B00;border-radius:8px;height:36px;padding:0 18px;font-family:Arial,Helvetica,sans-serif;font-size:13px;line-height:36px;mso-line-height-rule:exactly;font-weight:bold;white-space:nowrap;text-align:center;vertical-align:middle;"><a href="https://www.route101motorsports.com/products/ridershield-renter-insurance" style="color:#141414;font-weight:bold;font-size:13px;line-height:36px;text-decoration:none;">See RiderSHIELD &rarr;</a></td>
+      </tr></table>
+    </td>
+  </tr></table>
+  <p style="margin:12px 0 0;font-size:13px;line-height:20px;color:#666666;">Forgot to add Roadside or Rental Insurance? No problem. We can add them to your booking at check-in.</p>
+</td></tr>
+
+<!-- CONTACT -->
+<tr><td style="border:0;padding:28px 32px 30px;">
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#f6f6f6" style="border:0;border-collapse:separate;background:#f6f6f6;border-radius:12px;"><tr>
+    <td align="center" bgcolor="#f6f6f6" style="border:0;background:#f6f6f6;border-radius:12px;padding:20px;text-align:center;">
+      <p style="margin:0 0 12px;font-size:15px;line-height:20px;font-weight:bold;color:#141414;text-align:center;">Questions or changes?</p>
+      <table role="presentation" align="center" cellpadding="0" cellspacing="0" border="0" style="border:0;border-collapse:separate;margin:0 auto;"><tr>
+        <td bgcolor="#141414" height="40" valign="middle" align="center" style="border:0;background:#141414;border-radius:8px;height:40px;padding:0 18px;font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:40px;mso-line-height-rule:exactly;font-weight:bold;white-space:nowrap;text-align:center;vertical-align:middle;"><a href="tel:+18885095032" style="color:#ffffff;font-weight:bold;font-size:14px;line-height:40px;text-decoration:none;">Call (888) 509-5032</a></td>
+        <td width="10" style="border:0;padding:0;font-size:1px;">&nbsp;</td>
+        <td bgcolor="#ffffff" height="38" valign="middle" align="center" style="border:1px solid #141414;background:#ffffff;border-radius:8px;height:38px;padding:0 18px;font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:38px;mso-line-height-rule:exactly;font-weight:bold;white-space:nowrap;text-align:center;vertical-align:middle;"><a href="mailto:{{company.email}}" style="color:#141414;font-weight:bold;font-size:14px;line-height:38px;text-decoration:none;">Email us</a></td>
+      </tr></table>
+    </td>
+  </tr></table>
+</td></tr>
+
+<!-- FOOTER -->
+<tr><td align="center" bgcolor="#141414" style="border:0;background:#141414;padding:22px 32px;text-align:center;border-radius:0 0 14px 14px;">
+  <p style="margin:0;font-family:Anton,Impact,'Arial Narrow Bold','Arial Narrow',Arial,sans-serif;font-size:18px;line-height:24px;letter-spacing:1px;color:#ffffff;text-transform:uppercase;text-align:center;">SEE YOU {{order.startsAt}}<span style="color:#F26B00;">.</span></p>
+  <p style="margin:10px 0 0;font-size:13px;line-height:20px;color:#9a9a9a;text-align:center;">Route 101 Motorsports<br>6351 Corte Del Abeto #107, Carlsbad, CA 92011<br>Toll free (888) 509-5032 · <a href="mailto:{{company.email}}" style="color:#9a9a9a;">{{company.email}}</a></p>
+  <p style="margin:10px 0 0;font-size:13px;line-height:18px;font-weight:bold;color:#F26B00;letter-spacing:0.5px;text-align:center;">Go. Just go.™</p>
+</td></tr>
+
+</table>
+</td></tr>
+</table>
